@@ -1,21 +1,373 @@
 {
- "updated": "2026-11-30T20:01+00:00",
+ "updated": "2026-12-02T20:59+00:00",
  "items": [
   {
-   "t": "Enoch Cheeks leaves Antwerp to join Aris",
-   "u": "https://www.eurohoops.net/en/eurocup/2043161/enoch-cheeks-leaves-antwerp-to-join-aris/",
+   "t": "Victor Wembanyama has been named the NBA Western Conference defensive player of the month",
+   "u": "https://www.eurohoops.net/en/nba-news/2043909/victor-wembanyama-has-been-named-the-nba-western-conference-defensive-player-of-the-month/",
    "s": "Eurohoops",
    "l": "en",
-   "c": "international",
-   "d": "2026-11-30T19:28+00:00"
+   "c": "nba",
+   "d": "2026-12-02T20:34+00:00"
   },
   {
-   "t": "Tornike Shengelia opens up: “I am no hero!”",
-   "u": "https://www.eurohoops.net/en/fibawc/2043154/tornike-shengelia-opens-up-i-am-no-hero/",
+   "t": "EuroLeague releases injury updates before Round 15 start",
+   "u": "https://www.eurohoops.net/en/euroleague/2043886/euroleague-releases-injury-updates-before-round-15-start/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "euroleague",
+   "d": "2026-12-02T20:21+00:00"
+  },
+  {
+   "t": "Los 8 clasificados para la Minicopa Endesa 2027",
+   "u": "https://www.gigantes.com/baloncesto-cantera/minicopa-endesa-participantes-fase-final-2027/",
+   "s": "Gigantes del Basket",
+   "l": "es",
+   "c": "international",
+   "d": "2026-12-02T19:51+00:00"
+  },
+  {
+   "t": "¿Qué equipos están clasificados para la Segunda Ronda de la EuroLeague Women? Así es la clasificación virtual de los grupos",
+   "u": "https://www.gigantes.com/euroleague-women/equipos-clasificados-segunda-ronda-euroleague-women/",
+   "s": "Gigantes del Basket",
+   "l": "es",
+   "c": "women",
+   "d": "2026-12-02T19:38+00:00"
+  },
+  {
+   "t": "Sexta jornada de la EuroLeague Women: ¡Final de la Primera Ronda!",
+   "u": "https://www.gigantes.com/euroleague-women/euroleague-women-sexta-jornada-que-ha-pasado/",
+   "s": "Gigantes del Basket",
+   "l": "es",
+   "c": "women",
+   "d": "2026-12-02T17:56+00:00"
+  },
+  {
+   "t": "Dovydas Giedraitis has suffered a knee injury and is ruled out for an extended period",
+   "u": "https://www.eurohoops.net/en/euroleague/2043871/dovydas-giedraitis-has-suffered-a-knee-injury-and-is-ruled-out-for-an-extended-period/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "euroleague",
+   "d": "2026-12-02T17:49+00:00"
+  },
+  {
+   "t": "¡El primer clásico de la temporada está aquí! Real Madrid y Barça se enfrentan con muchos lesionados",
+   "u": "https://www.eurohoops.net/es/videos-es/2043870/el-primer-clasico-de-la-temporada-esta-aqui-real-madrid-y-barca-se-enfrentan-con-muchos-lesionados/",
+   "s": "Eurohoops",
+   "l": "es",
+   "c": "acb",
+   "d": "2026-12-02T17:43+00:00"
+  },
+  {
+   "t": "España tiene pie y medio en el Mundial: ¿Qué doce jugadores estarán en Catar 2027?",
+   "u": "https://www.eurohoops.net/es/videos-es/2043863/espana-tiene-pie-y-medio-en-el-mundial-que-doce-jugadores-estaran-en-catar-2027/",
+   "s": "Eurohoops",
+   "l": "es",
+   "c": "fiba",
+   "d": "2026-12-02T17:39+00:00"
+  },
+  {
+   "t": "Chris Jones will miss the clash against Fenerbahce",
+   "u": "https://www.eurohoops.net/en/euroleague/2043859/chris-jones-will-miss-the-clash-against-fenerbahce/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "euroleague",
+   "d": "2026-12-02T17:28+00:00"
+  },
+  {
+   "t": "Las nueve bajas del primer Clásico de la temporada entre Real Madrid y Barça",
+   "u": "https://www.gigantes.com/euroliga/ausencias-clasico-euroliga-diciembre-2026/",
+   "s": "Gigantes del Basket",
+   "l": "es",
+   "c": "acb",
+   "d": "2026-12-02T17:23+00:00"
+  },
+  {
+   "t": "Calendario Gigantes 2027: Especial Mundiales. Consíguelo aquí",
+   "u": "https://www.gigantes.com/selecciones/calendario-gigantes-2027-especial-mundiales/",
+   "s": "Gigantes del Basket",
+   "l": "es",
+   "c": "fiba",
+   "d": "2026-12-02T17:11+00:00"
+  },
+  {
+   "t": "Yoan Makoundou suffers a setback in his recovery and is separated from the team",
+   "u": "https://www.eurohoops.net/en/euroleague/2043848/yoan-makoundou-suffers-a-setback-in-his-recovery-and-is-separated-from-the-team/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "euroleague",
+   "d": "2026-12-02T17:02+00:00"
+  },
+  {
+   "t": "Yoan Makoundou recae de su lesión y queda apartado del grupo",
+   "u": "https://www.eurohoops.net/es/euroleague-es/2043823/yoan-makoundou-recae-de-su-lesion-y-queda-apartado-del-grupo/",
+   "s": "Eurohoops",
+   "l": "es",
+   "c": "international",
+   "d": "2026-12-02T16:15+00:00"
+  },
+  {
+   "t": "Pedro Martínez: “Sabemos que es un Clásico, estamos motivados e ilusionados”",
+   "u": "https://www.eurohoops.net/es/euroleague-es/2043805/pedro-martinez-sabemos-que-es-un-clasico-estamos-motivados-e-ilusionados/",
+   "s": "Eurohoops",
+   "l": "es",
+   "c": "international",
+   "d": "2026-12-02T16:08+00:00"
+  },
+  {
+   "t": "Chus Bueno confirmed that talks with the NBA are ongoing: “We need to find a formula of integration”",
+   "u": "https://www.eurohoops.net/en/euroleague/2043770/chus-bueno-confirmed-that-talks-with-the-nba-are-ongoing-we-need-to-find-a-formula-of-integration-rather-than-a-takeover/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "euroleague",
+   "d": "2026-12-02T14:36+00:00"
+  },
+  {
+   "t": "Malaga will host the Basketball Champions League Final Four in May",
+   "u": "https://www.eurohoops.net/en/fiba-champions-league/2043765/malaga-will-host-the-basketball-champions-league-final-four-in-may/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "euroleague",
+   "d": "2026-12-02T14:27+00:00"
+  },
+  {
+   "t": "Sekulic pide al Barça aparcar las emociones ante el Real Madrid: «Tenemos que tomarnos el clásico como un partido más»",
+   "u": "https://www.eurohoops.net/es/euroleague-es/2043732/sekulic-pide-al-barca-aparcar-las-emociones-ante-el-real-madrid-tenemos-que-tomarnos-el-clasico-como-un-partido-mas/",
+   "s": "Eurohoops",
+   "l": "es",
+   "c": "acb",
+   "d": "2026-12-02T12:43+00:00"
+  },
+  {
+   "t": "Joel Parra, antes del primer duelo entre Real Madrid y Barça de la temporada: “Un clásico es un partido distinto”",
+   "u": "https://www.eurohoops.net/es/euroleague-es/2043718/joel-parra-antes-del-primer-duelo-entre-real-madrid-y-barca-de-la-temporada-un-clasico-es-un-partido-distinto/",
+   "s": "Eurohoops",
+   "l": "es",
+   "c": "acb",
+   "d": "2026-12-02T12:31+00:00"
+  },
+  {
+   "t": "Campazzo returns and Hayes debuts, but Maledon, Abalde miss EuroLeague Clasico",
+   "u": "https://www.eurohoops.net/en/euroleague/2043717/facundo-campazzo-killian-hayes-theo-maledon-alberto-abalde-updates-real-madrid-versus-barcelona-euroleague/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "euroleague",
+   "d": "2026-12-02T12:21+00:00"
+  },
+  {
+   "t": "Maledon y Abalde se pierden el Clásico, pero Campazzo vuelve",
+   "u": "https://www.eurohoops.net/es/euroleague-es/2043715/maledon-y-abalde-se-pierden-el-clasico/",
+   "s": "Eurohoops",
+   "l": "es",
+   "c": "international",
+   "d": "2026-12-02T12:20+00:00"
+  },
+  {
+   "t": "¿Cuál es el problema de Luka Doncic? Nuevo episodio de NBA House",
+   "u": "https://www.gigantes.com/nba/cual-es-problema-luka-doncic/",
+   "s": "Gigantes del Basket",
+   "l": "es",
+   "c": "nba",
+   "d": "2026-12-02T12:03+00:00"
+  },
+  {
+   "t": "Alex Antetokounmpo signs with Swedish club Koping Stars after leaving Promitheas",
+   "u": "https://www.eurohoops.net/en/fiba/fiba-europe-cup-en/2043700/alex-antetokounmpo-parts-ways-with-promitheas-fiba-europe-cup/",
    "s": "Eurohoops",
    "l": "en",
    "c": "international",
-   "d": "2026-11-30T19:23+00:00"
+   "d": "2026-12-02T11:52+00:00"
+  },
+  {
+   "t": "Doncic planea retirarse en Los Ángeles y se fija un objetivo claro",
+   "u": "https://www.eurohoops.net/es/nba-news-es/2043690/doncic-planea-retirarse-en-los-angeles-y-se-fija-un-objetivo-claro/",
+   "s": "Eurohoops",
+   "l": "es",
+   "c": "international",
+   "d": "2026-12-02T11:26+00:00"
+  },
+  {
+   "t": "Mario Hezonja no evita el ‘trabajo sucio’ para los Cavs: «Las estadísticas no importan»",
+   "u": "https://www.eurohoops.net/es/nba-news-es/2043675/mario-hezonja-no-evita-el-trabajo-sucio-para-los-cavs-las-estadisticas-no-importan/",
+   "s": "Eurohoops",
+   "l": "es",
+   "c": "nba",
+   "d": "2026-12-02T10:36+00:00"
+  },
+  {
+   "t": "Chasson Randle signs with Tofas, Jordan Tillmon to Riga Zelli",
+   "u": "https://www.eurohoops.net/en/eurocup/2043664/chasson-randle-to-tofas-eurocup/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "international",
+   "d": "2026-12-02T10:20+00:00"
+  },
+  {
+   "t": "Evan Fournier and Marius Grigonis are intriguing EuroLeague Fantasy options",
+   "u": "https://www.eurohoops.net/en/trademarks/2043653/evan-fournier-marius-grigonis-euroleague-fantasy-tips/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "euroleague",
+   "d": "2026-12-02T10:12+00:00"
+  },
+  {
+   "t": "Resumen NBA: Giannis y Sengun ganan, Avdija vuelve a lo grande",
+   "u": "https://www.eurohoops.net/es/nba-news-es/2043657/resumen-nba-giannis-y-sengun-ganan-avdija-vuelve-a-lo-grande/",
+   "s": "Eurohoops",
+   "l": "es",
+   "c": "nba",
+   "d": "2026-12-02T09:57+00:00"
+  },
+  {
+   "t": "Nikola Djurisic out one month after injury with Serbia",
+   "u": "https://www.eurohoops.net/en/euroleague/2043646/nikola-djurisic-injury-update-crvena-zvezda-euroleague/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "euroleague",
+   "d": "2026-12-02T09:30+00:00"
+  },
+  {
+   "t": "Pablo Laso, sobre Sergio Llull en el nuevo documental de DAZN: “Para él, el Madrid es estar en la NBA”",
+   "u": "https://www.gigantes.com/mas-basket/pablo-laso-sobre-sergio-llull-en-el-nuevo-documental-de-dazn-para-el-el-madrid-es-estar-en-la-nba/",
+   "s": "Gigantes del Basket",
+   "l": "es",
+   "c": "nba",
+   "d": "2026-12-02T09:26+00:00"
+  },
+  {
+   "t": "Nace una nueva Euroliga con 24 equipos y dos conferencias: Nuevo episodio de Gigantes de la Euroliga",
+   "u": "https://www.gigantes.com/euroliga/nueva-competicion-24-equipos-2-conferencias-analisis/",
+   "s": "Gigantes del Basket",
+   "l": "es",
+   "c": "euroleague",
+   "d": "2026-12-02T08:51+00:00"
+  },
+  {
+   "t": "Nuevo episodio de Zona de Gigantes: Especial Preguntas y Respuestas",
+   "u": "https://www.gigantes.com/liga-endesa/zona-gigantes-preguntas-respuestas-acb/",
+   "s": "Gigantes del Basket",
+   "l": "es",
+   "c": "international",
+   "d": "2026-12-02T08:44+00:00"
+  },
+  {
+   "t": "Italian Wemby Luigi Suigo erupts for 32 points in 25 minutes",
+   "u": "https://www.eurohoops.net/en/ncaa/2043631/luigi-suigo-scores-32-points-villanova-ncaa/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "international",
+   "d": "2026-12-02T08:39+00:00"
+  },
+  {
+   "t": "El duro relato de Joe Ingles, cuenta por primera vez su depresión: «Bebía hasta quedarme dormido»",
+   "u": "https://www.gigantes.com/nba/joe-ingles-cuenta-primera-vez/",
+   "s": "Gigantes del Basket",
+   "l": "es",
+   "c": "international",
+   "d": "2026-12-02T08:23+00:00"
+  },
+  {
+   "t": "Trabzonspor adds Cook and Sav, injuries for Murcia, Pardubice",
+   "u": "https://www.eurohoops.net/en/fiba-champions-league/2043610/tyler-cook-to-trabzonspor-basketball-champions-league/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "acb",
+   "d": "2026-12-02T07:13+00:00"
+  },
+  {
+   "t": "Giannis Antetokounmpo values veteran grit, praises Klay Thompson: “Tuff”",
+   "u": "https://www.eurohoops.net/en/nba-news/2043594/giannis-antetokounmpo-talks-klay-thompson-miami-heat-nba/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "international",
+   "d": "2026-12-02T06:17+00:00"
+  },
+  {
+   "t": "Mario Hezonja embraces dirty work for Cavs: “Stats don’t matter”",
+   "u": "https://www.eurohoops.net/en/nba-news/2043592/mario-hezonja-talks-cleveland-cavaliers-ivica-zubac-nba/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "nba",
+   "d": "2026-12-02T06:14+00:00"
+  },
+  {
+   "t": "Remigijus Milasius, longtime Lithuanian league president, passes away at 69",
+   "u": "https://www.eurohoops.net/en/others/2043590/remigijus-milasius-dies-at-69-lithuania/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "international",
+   "d": "2026-12-02T06:10+00:00"
+  },
+  {
+   "t": "Doncic plans to retire in Los Angeles, sets clear goal",
+   "u": "https://www.eurohoops.net/en/nba-news/2043588/luka-doncic-talks-los-angeles-lakers-nba-4/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "international",
+   "d": "2026-12-02T06:06+00:00"
+  },
+  {
+   "t": "Raptors head coach Darko Rajakovic blasts refs after loss: “Complete BS”",
+   "u": "https://www.eurohoops.net/en/nba-news/2043579/darko-rajakovic-talks-referees-toronto-raptors-loss-nba/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "nba",
+   "d": "2026-12-02T05:46+00:00"
+  },
+  {
+   "t": "NBA Roundup: Giannis, Sengun, Gobert power victories, Avdija returns",
+   "u": "https://www.eurohoops.net/en/nba-news/2043577/giannis-antetokounmpo-deni-avdija-nba-european-recap/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "nba",
+   "d": "2026-12-02T05:34+00:00"
+  },
+  {
+   "t": "Dubai reportedly agrees to multi-year deal with Jassel Pérez",
+   "u": "https://www.eurohoops.net/en/euroleague/2043512/dubai-reportedly-agrees-to-multi-year-deal-with-jassel-perez/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "euroleague",
+   "d": "2026-12-01T18:42+00:00"
+  },
+  {
+   "t": "Miami albergará el Partido de las Estrellas de la NBA en 2028",
+   "u": "https://www.eurohoops.net/es/nba-news-es/2043367/miami-albergara-el-partido-de-las-estrellas-de-la-nba-en-2028/",
+   "s": "Eurohoops",
+   "l": "es",
+   "c": "nba",
+   "d": "2026-12-01T11:17+00:00"
+  },
+  {
+   "t": "Estados Unidos, Brasil y la República Dominicana aseguran su lugar en la Copa del Mundo de la FIBA",
+   "u": "https://www.eurohoops.net/es/fiba-world-cup-es/2043368/estados-unidos-brasil-y-la-republica-dominicana-aseguran-su-lugar-en-la-copa-del-mundo-de-la-fiba/",
+   "s": "Eurohoops",
+   "l": "es",
+   "c": "fiba",
+   "d": "2026-12-01T11:15+00:00"
+  },
+  {
+   "t": "Resumen de la NBA: Sengun supera a Doncic; Jokic suma un doble-doble en una derrota",
+   "u": "https://www.eurohoops.net/es/nba-news-es/2043369/resumen-de-la-nba-sengun-supera-a-doncic-jokic-suma-un-doble-doble-en-una-derrota/",
+   "s": "Eurohoops",
+   "l": "es",
+   "c": "nba",
+   "d": "2026-12-01T11:13+00:00"
+  },
+  {
+   "t": "Baskonia and Faried will move their cut-off date to the end of December",
+   "u": "https://www.eurohoops.net/en/euroleague/2043347/baskonia-and-faried-will-move-their-cut-off-date-to-the-end-of-december/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "euroleague",
+   "d": "2026-12-01T10:34+00:00"
+  },
+  {
+   "t": "Resumen de los clasificatorios europeos para el Mundial: Francia gana en una triple prórroga de locura",
+   "u": "https://www.eurohoops.net/es/fiba-world-cup-es/2043177/clasificatorios-europeos-para-el-mundial-eslovenia-y-estonia-aprietan-el-grupo-l/",
+   "s": "Eurohoops",
+   "l": "es",
+   "c": "fiba",
+   "d": "2026-11-30T20:06+00:00"
   },
   {
    "t": "Baskonia restrict Maccabi game to season-ticket holders",
@@ -34,28 +386,12 @@
    "d": "2026-11-30T18:43+00:00"
   },
   {
-   "t": "WC Qualifiers roundup: Estonia and Slovenia tighten Group L race",
-   "u": "https://www.eurohoops.net/en/fibawc/2043123/wc-qualifiers-roundup-estonia-beat-finland-in-espoo/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "fiba",
-   "d": "2026-11-30T18:40+00:00"
-  },
-  {
    "t": "Mark Cuban está explorando invertir en Hapoel Tel Aviv",
    "u": "https://www.eurohoops.net/es/euroleague-es/2043093/mark-cuban-esta-explorando-invertir-en-hapoel-tel-aviv/",
    "s": "Eurohoops",
    "l": "es",
    "c": "euroleague",
    "d": "2026-11-30T17:57+00:00"
-  },
-  {
-   "t": "Euroliga confirma su cambio de formato para la 27/28 y su ampliación a 24 equipos",
-   "u": "https://www.gigantes.com/euroliga/cambio-formato-euroliga-2027/",
-   "s": "Gigantes del Basket",
-   "l": "es",
-   "c": "euroleague",
-   "d": "2026-11-30T17:47+00:00"
   },
   {
    "t": "La Euroliga confirma la propuesta de los 24 equipos para la 27/28",
@@ -74,14 +410,6 @@
    "d": "2026-11-30T17:40+00:00"
   },
   {
-   "t": "Mercado Liga Endesa: Los movimientos del parón durante las ventanas FIBA",
-   "u": "https://www.gigantes.com/liga-endesa/mercado-liga-endesa-ventanas-fiba/",
-   "s": "Gigantes del Basket",
-   "l": "es",
-   "c": "acb",
-   "d": "2026-11-30T17:02+00:00"
-  },
-  {
    "t": "Mark Cuban reportedly exploring investment in Hapoel Tel Aviv",
    "u": "https://www.eurohoops.net/en/euroleague/2043058/mark-cuban-reportedly-exploring-investment-in-hapoel-tel-aviv/",
    "s": "Eurohoops",
@@ -90,28 +418,12 @@
    "d": "2026-11-30T16:35+00:00"
   },
   {
-   "t": "Justin Anderson leaves Dubai to join PAOK",
-   "u": "https://www.eurohoops.net/en/eurocup/2043034/justin-anderson-leaves-dubai-to-join-paok/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "international",
-   "d": "2026-11-30T15:39+00:00"
-  },
-  {
    "t": "Hapoel Tel Aviv owner confirms EuroLeague franchise, floats Monaco relocation",
    "u": "https://www.eurohoops.net/en/euroleague/2042977/ofer-yannay-talks-hapoel-tel-aviv-euroleague/",
    "s": "Eurohoops",
    "l": "en",
    "c": "euroleague",
    "d": "2026-11-30T12:31+00:00"
-  },
-  {
-   "t": "Acuerdo entre Euroliga y Yahoo Sports para la difusión de la competición en Estados Unidos",
-   "u": "https://www.gigantes.com/euroliga/euroliga-yahoo-sports-acuerdo-estados-unidos/",
-   "s": "Gigantes del Basket",
-   "l": "es",
-   "c": "euroleague",
-   "d": "2026-11-30T12:18+00:00"
   },
   {
    "t": "EuroLeague expands U.S. reach through new Yahoo Sports streaming deal",
@@ -138,38 +450,6 @@
    "d": "2026-11-30T11:09+00:00"
   },
   {
-   "t": "NBA House makes Manchester debut before Victor Wembanyama matchup",
-   "u": "https://www.eurohoops.net/en/nba-news/2042950/nba-house-coming-to-manchester-in-january/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "nba",
-   "d": "2026-11-30T11:08+00:00"
-  },
-  {
-   "t": "Qué supone para España la victoria frente a Grecia: Así quedan sus opciones para estar en el Mundial",
-   "u": "https://www.gigantes.com/selecciones/que-supone-espana-victoria-grecia/",
-   "s": "Gigantes del Basket",
-   "l": "es",
-   "c": "fiba",
-   "d": "2026-11-30T11:04+00:00"
-  },
-  {
-   "t": "Hugo González: «En los Celtics he aprendido a abrazar un rol y por eso puedo jugar cualquier noche y defender a muchos jugadores»",
-   "u": "https://www.gigantes.com/nba/hugo-gonzalez-en-los-celtics-he-aprendido-a-abrazar-un-rol-y-por-eso-puedo-jugar-cualquier-noche-y-defender-a-muchos-jugadores/",
-   "s": "Gigantes del Basket",
-   "l": "es",
-   "c": "nba",
-   "d": "2026-11-30T10:42+00:00"
-  },
-  {
-   "t": "Hassani Gravett reunites with Sabah, Darius Days to Bnei Herzliya",
-   "u": "https://www.eurohoops.net/en/fiba-champions-league/2042884/hassani-gravett-to-sabah-basketball-champions-league/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "international",
-   "d": "2026-11-30T09:17+00:00"
-  },
-  {
    "t": "Argentina consigue su billete, Uruguay vuelve al Mundial 41 años después",
    "u": "https://www.eurohoops.net/es/fiba-world-cup-es/2042879/argentina-consigue-su-billete-uruguay-vuelve-al-mundial-41-anos-despues/",
    "s": "Eurohoops",
@@ -186,38 +466,6 @@
    "d": "2026-11-30T08:52+00:00"
   },
   {
-   "t": "Resumen de la NBA: triple-doble de Jokic, Doncic y Wemby vuelven a brillar",
-   "u": "https://www.eurohoops.net/es/nba-news-es/2042861/resumen-de-la-nba-triple-doble-de-jokic-doncic-y-wemby-vuelven-a-brillar/",
-   "s": "Eurohoops",
-   "l": "es",
-   "c": "nba",
-   "d": "2026-11-30T08:40+00:00"
-  },
-  {
-   "t": "La selección española femenina, campeona del mundo de BSR 3×3",
-   "u": "https://www.gigantes.com/3x3/la-seleccion-espanola-femenina-campeona-del-mundo-de-bsr-3x3/",
-   "s": "Gigantes del Basket",
-   "l": "es",
-   "c": "women",
-   "d": "2026-11-30T08:06+00:00"
-  },
-  {
-   "t": "Tomas Satoransky ends FIBA career with emotional Czechia win over Belgium",
-   "u": "https://www.eurohoops.net/en/eurobasket/2042837/tomas-satoransky-retires-from-fiba-basketball-czechia/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "fiba",
-   "d": "2026-11-30T07:53+00:00"
-  },
-  {
-   "t": "El resumen de la noche NBA: Highlights, resultados y estadísticas. Barnes anota 41, Wembanyama se luce y Nurkic firma un triple-doble",
-   "u": "https://www.gigantes.com/nba/resumen-nba-hoy-highlights-resultados-estadisticas/",
-   "s": "Gigantes del Basket",
-   "l": "es",
-   "c": "nba",
-   "d": "2026-11-30T07:32+00:00"
-  },
-  {
    "t": "Garbajosa rejects closed EuroLeague model: “It’s not all about finances”",
    "u": "https://www.eurohoops.net/en/euroleague/2042827/jorge-garbajosa-talks-nba-europe-serbia-euroleague-fiba/",
    "s": "Eurohoops",
@@ -226,212 +474,12 @@
    "d": "2026-11-30T07:25+00:00"
   },
   {
-   "t": "Mundial 2027: estas son las selecciones clasificadas para Qatar",
-   "u": "https://www.gigantes.com/selecciones/mundial-2027-baloncesto-selecciones-clasificadas/",
-   "s": "Gigantes del Basket",
-   "l": "es",
-   "c": "fiba",
-   "d": "2026-11-30T07:22+00:00"
-  },
-  {
-   "t": "Stephen Curry shares Warriors return timeline: “Either New Orleans or Denver”",
-   "u": "https://www.eurohoops.net/en/nba-news/2042802/stephen-curry-talks-injury-updates-status-golden-state-warriors-nba/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "nba",
-   "d": "2026-11-30T05:48+00:00"
-  },
-  {
-   "t": "Mario Hezonja sponsors 33 dog adoptions: “Super important for me”",
-   "u": "https://www.eurohoops.net/en/nba-news/2042798/mario-hezonja-talks-dog-adoptions-cleveland-cavaliers-nba/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "international",
-   "d": "2026-11-30T05:25+00:00"
-  },
-  {
-   "t": "Nikola Jokic puts World Cup plans on hold: “We’ll see”",
-   "u": "https://www.eurohoops.net/en/fibawc/2042788/nikola-jokic-talks-serbia-denver-nuggets-world-cup-nba/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "fiba",
-   "d": "2026-11-30T04:14+00:00"
-  },
-  {
-   "t": "Argentina cruises past Canada, Uruguay books historic World Cup return",
-   "u": "https://www.eurohoops.net/en/fibawc/2042777/argentina-uruguay-clinch-world-cup-berth-americas-qualifiers-fiba/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "fiba",
-   "d": "2026-11-30T02:51+00:00"
-  },
-  {
-   "t": "NBA Roundup: Nurkic posts triple-double, Wemby, Giannis, Wagner, Doncic roll",
-   "u": "https://www.eurohoops.net/en/nba-news/2042774/victor-wembanyama-giannis-antetokounmpo-luka-doncic-nikola-jokic-nba-european-recap/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "nba",
-   "d": "2026-11-30T02:24+00:00"
-  },
-  {
-   "t": "España tumba a Grecia y tiene el Mundial en la mano: Nuevo vídeo en el canal",
-   "u": "https://www.gigantes.com/selecciones/espana-tumba-grecia-tiene-mundial-mano/",
-   "s": "Gigantes del Basket",
-   "l": "es",
-   "c": "fiba",
-   "d": "2026-11-29T20:47+00:00"
-  },
-  {
-   "t": "Kutluay’s son debuted for Turkey: “Hopefully, these will be the first points of a long career”",
-   "u": "https://www.eurohoops.net/en/fibawc/2042706/kutluays-son-debuted-for-turkey-hopefully-these-will-be-the-first-points-of-a-long-career/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "international",
-   "d": "2026-11-29T20:25+00:00"
-  },
-  {
-   "t": "España pone la directa hacia el Mundial con un convincente triunfo ante Grecia",
-   "u": "https://www.eurohoops.net/es/fiba-world-cup-es/2042627/espana-pone-la-directa-hacia-el-mundial-con-un-convincente-triunfo-ante-grecia/",
-   "s": "Eurohoops",
-   "l": "es",
-   "c": "fiba",
-   "d": "2026-11-29T19:01+00:00"
-  },
-  {
-   "t": "Resumen de las eliminatorias mundialistas: Gran victoria de Georgia; Serbia aplasta a Italia",
-   "u": "https://www.eurohoops.net/es/fiba-world-cup-es/2042604/resumen-de-las-eliminatorias-mundialistas-gran-victoria-de-georgia-turquia-vence-a-islandia/",
-   "s": "Eurohoops",
-   "l": "es",
-   "c": "international",
-   "d": "2026-11-29T17:49+00:00"
-  },
-  {
-   "t": "Nueva Zelanda, Japón y Australia se han clasificado para la Copa del Mundo FIBA",
-   "u": "https://www.eurohoops.net/es/fiba-world-cup-es/2042572/nueva-zelanda-japon-y-australia-se-han-clasificado-para-la-copa-del-mundo-fiba/",
-   "s": "Eurohoops",
-   "l": "es",
-   "c": "fiba",
-   "d": "2026-11-29T16:32+00:00"
-  },
-  {
-   "t": "Resumen de la NBA: Alperen Sengun y Matas Buzelis son los protagonistas",
-   "u": "https://www.eurohoops.net/es/nba-news-es/2042477/resumen-de-la-nba-alperen-sengun-y-matas-buzelis-son-los-protagonistas/",
-   "s": "Eurohoops",
-   "l": "es",
-   "c": "nba",
-   "d": "2026-11-29T10:48+00:00"
-  },
-  {
    "t": "Klara Holm completa un espectacular triple-doble en otra victoria de Azulmarino Mallorca Palma",
    "u": "https://www.gigantes.com/liga-femenina/klara-holm-triple-doble-lf-endesa/",
    "s": "Gigantes del Basket",
    "l": "es",
    "c": "women",
    "d": "2026-11-28T21:46+00:00"
-  },
-  {
-   "t": "La Federación Francesa de Baloncesto denunciará ante la FIBA ​​los comentarios de Ergin Ataman",
-   "u": "https://www.eurohoops.net/es/fiba-world-cup-es/2042378/la-federacion-francesa-de-baloncesto-denunciara-ante-la-fiba-%e2%80%8b%e2%80%8blos-comentarios-de-ergin-ataman/",
-   "s": "Eurohoops",
-   "l": "es",
-   "c": "fiba",
-   "d": "2026-11-28T19:59+00:00"
-  },
-  {
-   "t": "Cuatro cambios en la convocatoria de Grecia para el partido ante España",
-   "u": "https://www.eurohoops.net/es/fiba-world-cup-es/2042356/cuatro-cambios-en-la-convocatoria-de-grecia-para-el-partido-ante-espana/",
-   "s": "Eurohoops",
-   "l": "es",
-   "c": "international",
-   "d": "2026-11-28T18:18+00:00"
-  },
-  {
-   "t": "Alberto Abalde vuelve a la Selección: “Es una cita muy especial, es algo precioso para mí”",
-   "u": "https://www.eurohoops.net/es/fiba-world-cup-es/2042342/alberto-abalde-vuelve-a-la-seleccion-es-una-cita-muy-especial-es-algo-precioso-para-mi/",
-   "s": "Eurohoops",
-   "l": "es",
-   "c": "fiba",
-   "d": "2026-11-28T17:51+00:00"
-  },
-  {
-   "t": "Chus Mateo es cauto ante Grecia: “Sabemos a quién nos enfrentamos, es un equipo campeón”",
-   "u": "https://www.eurohoops.net/es/fiba-world-cup-es/2042328/chus-mateo-es-cauto-ante-grecia-sabemos-a-quien-nos-enfrentamos-es-un-equipo-campeon/",
-   "s": "Eurohoops",
-   "l": "es",
-   "c": "international",
-   "d": "2026-11-28T17:03+00:00"
-  },
-  {
-   "t": "España quiere ‘vengarse’ de Grecia ante su gente",
-   "u": "https://www.eurohoops.net/es/fiba-world-cup-es/2042306/espana-quiere-vengarse-de-grecia-ante-su-gente/",
-   "s": "Eurohoops",
-   "l": "es",
-   "c": "international",
-   "d": "2026-11-28T16:15+00:00"
-  },
-  {
-   "t": "Lester Quiñones confirma el interés de Madrid y Barça… pero solo piensa en la NBA",
-   "u": "https://www.eurohoops.net/es/euroleague-es/2042253/lester-quinones-confirma-el-interes-de-madrid-y-barca-pero-solo-piensa-en-la-nba/",
-   "s": "Eurohoops",
-   "l": "es",
-   "c": "nba",
-   "d": "2026-11-28T11:24+00:00"
-  },
-  {
-   "t": "Quinones confirms Madrid and Barcelona interest, weighs them against NBA goal",
-   "u": "https://www.eurohoops.net/en/euroleague/2042247/lester-quinones-confirms-real-madrid-barcelona-interest-euroleague/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "euroleague",
-   "d": "2026-11-28T11:14+00:00"
-  },
-  {
-   "t": "Giannis reacciona al revés de Grecia en el Mundial: «Deberíamos haber ganado»",
-   "u": "https://www.eurohoops.net/es/fiba-world-cup-es/2042244/giannis-reacciona-al-reves-de-grecia-en-el-mundial-deberiamos-haber-ganado/",
-   "s": "Eurohoops",
-   "l": "es",
-   "c": "fiba",
-   "d": "2026-11-28T10:57+00:00"
-  },
-  {
-   "t": "Resumen de la NBA: Wemby vence a Doncic para cerrar la primera fase de la Copa",
-   "u": "https://www.eurohoops.net/es/nba-news-es/2042235/resumen-de-la-nba-wemby-vence-a-doncic-para-cerrar-la-primera-fase-de-la-copa/",
-   "s": "Eurohoops",
-   "l": "es",
-   "c": "nba",
-   "d": "2026-11-28T10:29+00:00"
-  },
-  {
-   "t": "Panathinaikos has filed two complaints against Olympiacos and Bartzokas",
-   "u": "https://www.eurohoops.net/en/euroleague/2042044/panathinaikos-has-filed-two-complaints-against-olympiacos-and-bartzokas/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "euroleague",
-   "d": "2026-11-27T19:55+00:00"
-  },
-  {
-   "t": "Resumen de los clasificatorios para el Mundial: Cinco selecciones ya están en Catar 2027",
-   "u": "https://www.eurohoops.net/es/fiba-world-cup-es/2042022/resumen-de-los-clasificatorios-para-el-mundial-francia-asegura-su-lugar/",
-   "s": "Eurohoops",
-   "l": "es",
-   "c": "fiba",
-   "d": "2026-11-27T19:12+00:00"
-  },
-  {
-   "t": "Dejan Bodiroga has stepped down as a member of the Serbian National Assembly",
-   "u": "https://www.eurohoops.net/en/euroleague/2041966/dejan-bodiroga-has-stepped-down-as-a-member-of-the-serbian-national-assembly/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "euroleague",
-   "d": "2026-11-27T17:32+00:00"
-  },
-  {
-   "t": "Paris’ Nadir Hifi named EuroLeague MVP of November",
-   "u": "https://www.eurohoops.net/en/euroleague/2041828/pariss-nadir-hifi-named-euroleague-mvp-of-november/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "euroleague",
-   "d": "2026-11-27T13:08+00:00"
   },
   {
    "t": "El mercado, al instante. Las últimas altas y bajas hoy en la Liga Femenina Endesa: Ainhoa López, Marta García, Laura Erikstrup…",
@@ -448,14 +496,6 @@
    "l": "es",
    "c": "women",
    "d": "2026-11-26T11:10+00:00"
-  },
-  {
-   "t": "¿Qué equipos están clasificados para la Segunda Ronda de la EuroLeague Women? Así es la clasificación virtual de los grupos",
-   "u": "https://www.gigantes.com/euroleague-women/equipos-clasificados-segunda-ronda-euroleague-women/",
-   "s": "Gigantes del Basket",
-   "l": "es",
-   "c": "women",
-   "d": "2026-11-26T10:10+00:00"
   },
   {
    "t": "La Primera FEB se va con sus selecciones: 20 jugadores de la categoría, en las Ventanas FIBA rumbo al Mundial 2027",
@@ -552,14 +592,6 @@
    "l": "es",
    "c": "women",
    "d": "2026-11-05T16:21+00:00"
-  },
-  {
-   "t": "Las Valkyries tocan la gloria en la WNBA con Lorena Torres como representante española",
-   "u": "https://www.gigantes.com/wnba/lorena-torres-wnba-campeonas-valkyries/",
-   "s": "Gigantes del Basket",
-   "l": "es",
-   "c": "women",
-   "d": "2026-11-01T11:22+00:00"
   }
  ]
 }
