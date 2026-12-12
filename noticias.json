@@ -1,8 +1,320 @@
 {
- "updated": "2026-12-11T20:25+00:00",
+ "updated": "2026-12-12T20:19+00:00",
  "items": [
   {
-   "t": "EuroLeague roundup: Dubai cruises past Besiktas",
+   "t": "Mavericks' Irving has thumb fracture but considered day-to-day",
+   "u": "https://www.espn.com/nba/story/_/id/50761975/mavs-kyrie-irving-thumb-fracture-need-surgery",
+   "s": "ESPN",
+   "l": "en",
+   "c": "nba",
+   "d": "2026-12-12T19:22+00:00"
+  },
+  {
+   "t": "Warriors' Green to miss 2nd straight game; no setbacks for Moody",
+   "u": "https://www.espn.com/nba/story/_/id/50762210/warriors-draymond-green-ruled-second-straight-game",
+   "s": "ESPN",
+   "l": "en",
+   "c": "nba",
+   "d": "2026-12-12T19:22+00:00"
+  },
+  {
+   "t": "Tatum says no to Cup banner: Celtics' rafters reserved for NBA titles",
+   "u": "https://www.espn.com/nba/story/_/id/50758195/celtics-jayson-tatum-says-no-nba-cup-banner-td-garden",
+   "s": "ESPN",
+   "l": "en",
+   "c": "nba",
+   "d": "2026-12-12T19:22+00:00"
+  },
+  {
+   "t": "Spurs injuries mount as Fox (hamstring) exits, Harper (ankle) plays through pain",
+   "u": "https://www.espn.com/nba/story/_/id/50757102/spurs-deaaron-fox-ruled-nba-cup-final-hamstring-injury",
+   "s": "ESPN",
+   "l": "en",
+   "c": "nba",
+   "d": "2026-12-12T19:22+00:00"
+  },
+  {
+   "t": "Silver anticipates vote on NBA expansion to come in 'relatively near term'",
+   "u": "https://www.espn.com/nba/story/_/id/50756601/adam-silver-anticipates-vote-nba-expansion-come-relatively-term",
+   "s": "ESPN",
+   "l": "en",
+   "c": "nba",
+   "d": "2026-12-12T19:22+00:00"
+  },
+  {
+   "t": "NBA admits costly missed call by referee late in Lakers' loss to Jazz",
+   "u": "https://www.espn.com/nba/story/_/id/50755458/nba-admits-costly-referee-mistake-late-lakers-loss-jazz",
+   "s": "ESPN",
+   "l": "en",
+   "c": "nba",
+   "d": "2026-12-12T19:22+00:00"
+  },
+  {
+   "t": "🎁 'Luka Claus'? Doncic gifts over 140 espresso machines to Lakers players and staff",
+   "u": "https://www.espn.com/nba/story/_/id/50757826/luka-doncic-espresso-machine-gifts-lakers",
+   "s": "ESPN",
+   "l": "en",
+   "c": "nba",
+   "d": "2026-12-12T19:22+00:00"
+  },
+  {
+   "t": "NBA trade intel: What we're hearing on AD, Zion, Herro and more top targets",
+   "u": "https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis",
+   "s": "ESPN",
+   "l": "en",
+   "c": "nba",
+   "d": "2026-12-12T18:18+00:00"
+  },
+  {
+   "t": "NBA Cup winners, losers and all-tourney team: Tatum, Wemby, more Year 4 standouts",
+   "u": "https://www.espn.com/nba/story/_/id/50755606/cup-final-wembanyama-tatum-winners-losers",
+   "s": "ESPN",
+   "l": "en",
+   "c": "nba",
+   "d": "2026-12-12T18:17+00:00"
+  },
+  {
+   "t": "La ABA pospone cuatro partidos debido a la tragedia en Serbia",
+   "u": "https://www.eurohoops.net/es/aba-es/2048608/la-aba-pospone-cuatro-partidos-debido-a-la-tragedia-en-serbia/",
+   "s": "Eurohoops",
+   "l": "es",
+   "c": "international",
+   "d": "2026-12-12T16:40+00:00"
+  },
+  {
+   "t": "Mac McClung leaves Girona",
+   "u": "https://www.eurohoops.net/en/acb/2048565/mac-mcclung-leaves-girona/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "acb",
+   "d": "2026-12-12T15:38+00:00"
+  },
+  {
+   "t": "Mac McClung abandona Girona",
+   "u": "https://www.eurohoops.net/es/acb-es/2048553/mac-mcclung-abandona-girona/",
+   "s": "Eurohoops",
+   "l": "es",
+   "c": "acb",
+   "d": "2026-12-12T15:27+00:00"
+  },
+  {
+   "t": "ABA League postponed four games due to the tragedy in Serbia",
+   "u": "https://www.eurohoops.net/en/aba/2048545/aba-league-postponed-four-games-due-to-the-tragedy-in-serbia/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "international",
+   "d": "2026-12-12T15:19+00:00"
+  },
+  {
+   "t": "Mac McClung se desvincula del FIATC Girona",
+   "u": "https://www.gigantes.com/liga-endesa/mac-mcclung-salida-fiatc-girona/",
+   "s": "Gigantes del Basket",
+   "l": "es",
+   "c": "acb",
+   "d": "2026-12-12T15:00+00:00"
+  },
+  {
+   "t": "Greek streamer bids record €150 million for EuroLeague rights",
+   "u": "https://www.eurohoops.net/en/euroleague/2048487/greek-streamer-bids-record-e150-million-for-euroleague-rights/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "euroleague",
+   "d": "2026-12-12T12:09+00:00"
+  },
+  {
+   "t": "Fenerbahce cruises on the road and collects fifth straight win, Payne leads Efes",
+   "u": "https://www.eurohoops.net/en/tbl/2048378/fenerbahce-at-bandirma-bsl-round-11-recap-turkiye/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "euroleague",
+   "d": "2026-12-12T11:58+00:00"
+  },
+  {
+   "t": "Moses Wright se lleva su tercer MVP de la jornada Euroliga en los últimos cuatro partidos",
+   "u": "https://www.eurohoops.net/es/euroleague-es/2048472/moses-wright-se-lleva-su-tercer-mvp-de-la-jornada-euroliga-en-los-ultimos-cuatro-partidos/",
+   "s": "Eurohoops",
+   "l": "es",
+   "c": "euroleague",
+   "d": "2026-12-12T11:19+00:00"
+  },
+  {
+   "t": "Moses Wright claims third EuroLeague MVP honor in four rounds",
+   "u": "https://www.eurohoops.net/en/euroleague/2048377/moses-wright-round-16-mvp-euroleague/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "euroleague",
+   "d": "2026-12-12T11:03+00:00"
+  },
+  {
+   "t": "Ettore Messina prevé una escisión inevitable en el baloncesto europeo",
+   "u": "https://www.eurohoops.net/es/euroleague-es/2048459/ettore-messina-preve-una-escision-inevitable-en-el-baloncesto-europeo/",
+   "s": "Eurohoops",
+   "l": "es",
+   "c": "international",
+   "d": "2026-12-12T10:56+00:00"
+  },
+  {
+   "t": "Ettore Messina sees inevitable European split, warns of reckless spending",
+   "u": "https://www.eurohoops.net/en/euroleague/2048450/ettore-messina-talks-euroleague-nba-italy/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "euroleague",
+   "d": "2026-12-12T10:07+00:00"
+  },
+  {
+   "t": "Silver reafirma la NBA en Europa: “No existe ningún escenario en el que abandonemos este proyecto”",
+   "u": "https://www.eurohoops.net/es/nba-news-es/2048437/silver-reafirma-la-nba-en-europa-no-existe-ningun-escenario-en-el-que-abandonemos-este-proyecto/",
+   "s": "Eurohoops",
+   "l": "es",
+   "c": "nba",
+   "d": "2026-12-12T09:41+00:00"
+  },
+  {
+   "t": "Los Celtics ganan a Wemby para conquistar la NBA Cup",
+   "u": "https://www.eurohoops.net/es/nba-news-es/2048430/los-celtics-ganan-a-wemby-para-conquistar-la-nba-cup/",
+   "s": "Eurohoops",
+   "l": "es",
+   "c": "nba",
+   "d": "2026-12-12T09:13+00:00"
+  },
+  {
+   "t": "El resumen de la noche NBA: Highlights, resultados y estadísticas. Boston Celtics conquista la Copa NBA con Paul George como protagonista",
+   "u": "https://www.gigantes.com/nba/resumen-nba-hoy-highlights-resultados-estadisticas/",
+   "s": "Gigantes del Basket",
+   "l": "es",
+   "c": "nba",
+   "d": "2026-12-12T08:05+00:00"
+  },
+  {
+   "t": "Cedevita Olimpija, Tortona hit with injuries, Slask parts ways with Czerniewicz",
+   "u": "https://www.eurohoops.net/en/eurocup/2048402/cedevita-olimpija-tortona-injury-updates-eurocup/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "international",
+   "d": "2026-12-12T07:12+00:00"
+  },
+  {
+   "t": "Pelle Larsson doubtful as Giannis Antetokounmpo clears Heat injury report",
+   "u": "https://www.eurohoops.net/en/nba-news/2048399/pelle-larsson-injury-update-miami-heat-nba-2/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "nba",
+   "d": "2026-12-12T06:35+00:00"
+  },
+  {
+   "t": "JeQuan Lewis extends Cholet stay, Sander Raieste awaits procedure",
+   "u": "https://www.eurohoops.net/en/fiba-champions-league/2048387/cholet-keeps-jequan-lewis-basketball-champions-league/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "international",
+   "d": "2026-12-12T05:56+00:00"
+  },
+  {
+   "t": "Grading both sides of the head-scratching Nets-Pelicans trade: Why did both teams do this deal?",
+   "u": "https://www.espn.com/nba/story/_/id/50747479/trade-grades-nets-pelicans-porter-murphy",
+   "s": "ESPN",
+   "l": "en",
+   "c": "nba",
+   "d": "2026-12-12T05:14+00:00"
+  },
+  {
+   "t": "Copa NBA 2026: Resultados, clasificación, partidos y cuadro",
+   "u": "https://www.gigantes.com/nba/copa-nba-resultados-clasificacion-cuadro/",
+   "s": "Gigantes del Basket",
+   "l": "es",
+   "c": "nba",
+   "d": "2026-12-12T05:05+00:00"
+  },
+  {
+   "t": "Wembanyama blasts mistakes after Cup defeat: “That won’t cut it”",
+   "u": "https://www.eurohoops.net/en/nba-news/2048372/victor-wembanyama-talks-nba-cup-loss-san-antonio-spurs-nba/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "nba",
+   "d": "2026-12-12T04:40+00:00"
+  },
+  {
+   "t": "Boston Celtics weather Wemby’s 30 to capture NBA Cup",
+   "u": "https://www.eurohoops.net/en/nba-news/2048355/boston-celtics-win-cup-victor-wembanyama-nba/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "nba",
+   "d": "2026-12-12T03:38+00:00"
+  },
+  {
+   "t": "Silver reaffirms NBA Europe: “No scenario where we abandon this project”",
+   "u": "https://www.eurohoops.net/en/nba-news/2048350/adam-silver-talks-nba-europe-euroleague/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "nba",
+   "d": "2026-12-12T01:47+00:00"
+  },
+  {
+   "t": "Sekulic, tras la derrota ante Partizan: “Jugamos casi todos los partidos con una plantilla diferente”",
+   "u": "https://www.eurohoops.net/es/euroleague-es/2048334/sekulic-tras-la-derrota-ante-partizan-jugamos-casi-todos-los-partidos-con-una-plantilla-diferente/",
+   "s": "Eurohoops",
+   "l": "es",
+   "c": "euroleague",
+   "d": "2026-12-11T23:49+00:00"
+  },
+  {
+   "t": "Nunn was in hospital two days before Greek derby win",
+   "u": "https://www.eurohoops.net/en/euroleague/2048332/nunn-was-in-hospital-two-days-before-greek-derby-win/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "euroleague",
+   "d": "2026-12-11T23:39+00:00"
+  },
+  {
+   "t": "El Kids&Us Manresa remonta 15 puntos tras el descanso y mantiene su gran racha de victoria: ¡5 seguidas!",
+   "u": "https://www.gigantes.com/liga-endesa/racha-manresa-remontada-tenerife/",
+   "s": "Gigantes del Basket",
+   "l": "es",
+   "c": "acb",
+   "d": "2026-12-11T23:00+00:00"
+  },
+  {
+   "t": "Las palabras de Aleksander Sekulic tras la quinta derrota seguida del Barça en Euroliga",
+   "u": "https://www.gigantes.com/euroliga/palabras-sekulic-partizan-derrota/",
+   "s": "Gigantes del Basket",
+   "l": "es",
+   "c": "euroleague",
+   "d": "2026-12-11T22:47+00:00"
+  },
+  {
+   "t": "Obradovic celebrates derby win, Bartzokas admits: “We lost our minds”",
+   "u": "https://www.eurohoops.net/en/euroleague/2048254/obradovic-celebrates-derby-win-bartzokas-admits-we-lost-our-minds/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "euroleague",
+   "d": "2026-12-11T21:58+00:00"
+  },
+  {
+   "t": "Una nueva derrota para el Barça en la Euroliga",
+   "u": "https://www.eurohoops.net/es/euroleague-es/2048230/una-nueva-derrota-para-el-barca-en-la-euroliga/",
+   "s": "Eurohoops",
+   "l": "es",
+   "c": "euroleague",
+   "d": "2026-12-11T21:49+00:00"
+  },
+  {
+   "t": "Virtus Bologna opens new arena with a 100-point performance",
+   "u": "https://www.eurohoops.net/en/euroleague/2048233/virtus-bologna-opens-new-arena-with-a-100-point-performance/",
+   "s": "Eurohoops",
+   "l": "en",
+   "c": "euroleague",
+   "d": "2026-12-11T21:44+00:00"
+  },
+  {
+   "t": "Resumen de la Euroliga: el Panathinaikos gana el derbi griego; el Dubái se impone con comodidad al Besiktas",
+   "u": "https://www.eurohoops.net/es/euroleague-es/2048214/resumen-de-la-euroliga-el-panathinaikos-gana-el-derbi-griego-el-dubai-se-impone-con-comodidad-al-besiktas/",
+   "s": "Eurohoops",
+   "l": "es",
+   "c": "euroleague",
+   "d": "2026-12-11T21:29+00:00"
+  },
+  {
+   "t": "EuroLeague roundup: Panathinaikos wins Greek derby, Dubai cruises past Besiktas",
    "u": "https://www.eurohoops.net/en/euroleague/2048050/euroleague-roundup-dubai-cruises-past-besiktas/",
    "s": "Eurohoops",
    "l": "en",
@@ -18,7 +330,15 @@
    "d": "2026-12-11T17:52+00:00"
   },
   {
-   "t": "Qué ha pasado hoy en la jornada 16 de la Euroliga: Baskonia sigue en racha; derrotas de Real Madrid y Valencia Basket",
+   "t": "Is Trey Murphy the big winner in Pelicans-Nets deal?",
+   "u": "https://www.espn.com/fantasy/basketball/story/_/id/50752383/fantasy-basketball-trade-michael-porter-trey-murphy",
+   "s": "ESPN",
+   "l": "en",
+   "c": "nba",
+   "d": "2026-12-11T17:20+00:00"
+  },
+  {
+   "t": "Qué ha pasado hoy en la jornada 16 de la Euroliga: El Barça no puede con el Partizan y cae en Belgrado",
    "u": "https://www.gigantes.com/euroliga/que-ha-pasado-hoy-jornada-16-euroliga-2026/",
    "s": "Gigantes del Basket",
    "l": "es",
@@ -90,36 +410,12 @@
    "d": "2026-12-11T12:22+00:00"
   },
   {
-   "t": "FIBA locks in 20-day schedule across four cities for EuroBasket 2029",
-   "u": "https://www.eurohoops.net/en/eurobasket/2047906/fiba-eurobasket-2029-dates-and-competition-schedule-confirmed/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "fiba",
-   "d": "2026-12-11T12:15+00:00"
-  },
-  {
-   "t": "What Does Bonus Mean in Basketball? NBA and EuroLeague Foul Rules Explained",
-   "u": "https://www.eurohoops.net/en/bet/2047931/what-does-bonus-mean-in-basketball-nba-and-euroleague-foul-rules-explained/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "nba",
-   "d": "2026-12-11T11:00+00:00"
-  },
-  {
    "t": "Tomas Masiulis steps down as Zalgiris head coach in the EuroLeague",
    "u": "https://www.eurohoops.net/en/euroleague/2047864/tomas-masiulis-resigns-zalgiris-euroleague/",
    "s": "Eurohoops",
    "l": "en",
    "c": "euroleague",
    "d": "2026-12-11T10:33+00:00"
-  },
-  {
-   "t": "Top 5 unforgettable EuroLeague derbies between Panathinaikos and Olympiacos",
-   "u": "https://www.eurohoops.net/en/trademarks/2047836/panathinaikos-versus-olympiacos-top-5-euroleague/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "euroleague",
-   "d": "2026-12-11T10:24+00:00"
   },
   {
    "t": "Ángel Delgado firma con iLERNA Lleida para esta temporada",
@@ -146,54 +442,6 @@
    "d": "2026-12-11T10:17+00:00"
   },
   {
-   "t": "Perasovic se rinde a Joksimovic y su brillante futuro: «En 3 o 4 años va a ser una bestia»",
-   "u": "https://www.gigantes.com/euroliga/palabras-perasovic-joksimovic-futuro/",
-   "s": "Gigantes del Basket",
-   "l": "es",
-   "c": "international",
-   "d": "2026-12-11T10:11+00:00"
-  },
-  {
-   "t": "Por qué Pelicans y Nets han traspasado a Michael Porter Jr y Trey Murphy",
-   "u": "https://www.gigantes.com/nba/pelicans-nets-michael-porter-trey-murphy-traspaso/",
-   "s": "Gigantes del Basket",
-   "l": "es",
-   "c": "nba",
-   "d": "2026-12-11T10:10+00:00"
-  },
-  {
-   "t": "El iLERNA Lleida confirma sus cuatro fichajes para buscar cambiar su dinámica",
-   "u": "https://www.gigantes.com/liga-endesa/fichajes-ilerna-lleida-ventanas-2026/",
-   "s": "Gigantes del Basket",
-   "l": "es",
-   "c": "acb",
-   "d": "2026-12-11T09:40+00:00"
-  },
-  {
-   "t": "Javon Bess moves to Antwerp, Rob Edwards leaves Reggio Emilia",
-   "u": "https://www.eurohoops.net/en/fiba-champions-league/2047827/javon-bess-to-antwerp-basketball-champions-league/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "international",
-   "d": "2026-12-11T09:26+00:00"
-  },
-  {
-   "t": "El resumen de la noche NBA: Highlights, resultados y estadísticas. Baba Miller bate su récord, doble-doble de Aday y los Lakers tropiezan",
-   "u": "https://www.gigantes.com/nba/resumen-nba-hoy-highlights-resultados-estadisticas/",
-   "s": "Gigantes del Basket",
-   "l": "es",
-   "c": "nba",
-   "d": "2026-12-11T09:05+00:00"
-  },
-  {
-   "t": "Consigue gratis un NBA League Pass para toda la temporada",
-   "u": "https://www.gigantes.com/nba/consigue-gratis-nba-league-pass-toda-temporada/",
-   "s": "Gigantes del Basket",
-   "l": "es",
-   "c": "nba",
-   "d": "2026-12-11T08:52+00:00"
-  },
-  {
    "t": "EuroLeague official injury report highlights key roster changes for Friday",
    "u": "https://www.eurohoops.net/en/euroleague/2047821/round-16-injury-report-euroleague/",
    "s": "Eurohoops",
@@ -202,52 +450,20 @@
    "d": "2026-12-11T08:47+00:00"
   },
   {
-   "t": "Jokic sends message amid growing Nuggets frustration: “I’m not a loser”",
-   "u": "https://www.eurohoops.net/en/nba-news/2047771/nikola-jokic-talks-denver-nuggets-loss-situation-nba/",
-   "s": "Eurohoops",
+   "t": "Four big questions on the 2027 NBA draft: Is the race for No. 1 already over?",
+   "u": "https://www.espn.com/nba/story/_/id/50732685/2027-nba-draft-questions-lottery-reform",
+   "s": "ESPN",
    "l": "en",
    "c": "nba",
-   "d": "2026-12-11T07:41+00:00"
+   "d": "2026-12-11T07:32+00:00"
   },
   {
-   "t": "Aldama backs NBA and FIBA teammate de Larrea: “He’s got it”",
-   "u": "https://www.eurohoops.net/en/nba-news/2047757/sergio-de-larrea-injury-update-santi-aldama-dallas-mavericks-nba/",
-   "s": "Eurohoops",
+   "t": "New 2027 mock draft: Who the Pelicans, Wizards take at the top",
+   "u": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks",
+   "s": "ESPN",
    "l": "en",
    "c": "nba",
-   "d": "2026-12-11T06:52+00:00"
-  },
-  {
-   "t": "Nets trade Porter, Mann, picks to Pelicans for Murphy, Poole",
-   "u": "https://www.eurohoops.net/en/nba-news/2047746/michael-porter-jr-terance-mann-trey-murphy-iii-jordan-poole-trade-brooklyn-nets-new-orleans-pelicans-nba/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "nba",
-   "d": "2026-12-11T06:21+00:00"
-  },
-  {
-   "t": "Giannis jokes about auctioning detached toenail: “Anyone want to buy it”",
-   "u": "https://www.eurohoops.net/en/nba-news/2047725/giannis-antetokounmpo-talks-toenail-injury-miami-heat-nba/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "international",
-   "d": "2026-12-11T04:59+00:00"
-  },
-  {
-   "t": "NBA Roundup: Giannis confronts Harden in blowout, Sengun triple-doubles, Jokic drops",
-   "u": "https://www.eurohoops.net/en/nba-news/2047703/giannis-antetokounmpo-nikola-jokic-nba-european-recap-2/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "nba",
-   "d": "2026-12-11T02:58+00:00"
-  },
-  {
-   "t": "Wemby questionable for NBA Cup Final: “I intend to play”",
-   "u": "https://www.eurohoops.net/en/nba-news/2047701/victor-wembanyama-talks-injury-status-cup-final-san-antonio-spurs-nba/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "nba",
-   "d": "2026-12-11T01:54+00:00"
+   "d": "2026-12-11T07:32+00:00"
   },
   {
    "t": "Nine straight and counting: Nadir Hifi and Paris close in on club record",
@@ -256,6 +472,14 @@
    "l": "en",
    "c": "euroleague",
    "d": "2026-12-10T22:23+00:00"
+  },
+  {
+   "t": "Young stars, rising potential and future faces of the league",
+   "u": "https://www.espn.com/nba/story/_/id/50715077/ranking-wembanyama-flagg-dybantsa-25-25",
+   "s": "ESPN",
+   "l": "en",
+   "c": "nba",
+   "d": "2026-12-10T22:16+00:00"
   },
   {
    "t": "El Real Madrid cae ante el equipo más en forma de la Euroliga",
@@ -354,6 +578,22 @@
    "d": "2026-12-10T18:36+00:00"
   },
   {
+   "t": "NBA Power Rankings: Lessons learned from the NBA Cup for all 30 teams",
+   "u": "https://www.espn.com/nba/story/_/id/50725768/nba-power-rankings-all-30-nba-cup-lessons",
+   "s": "ESPN",
+   "l": "en",
+   "c": "nba",
+   "d": "2026-12-10T13:24+00:00"
+  },
+  {
+   "t": "'It's complicated': What to make of the NBA's early-season injury wave",
+   "u": "https://www.espn.com/nba/story/_/id/50658808/nba-early-season-injuries-causes",
+   "s": "ESPN",
+   "l": "en",
+   "c": "nba",
+   "d": "2026-12-10T13:24+00:00"
+  },
+  {
    "t": "Tres historias en la Liga Femenina Endesa: el momento de Conner, la llegada de Berger y la canasta de Driessen",
    "u": "https://www.gigantes.com/liga-femenina/conner-berger-driessen-lf-endesa/",
    "s": "Gigantes del Basket",
@@ -368,6 +608,14 @@
    "l": "en",
    "c": "euroleague",
    "d": "2026-12-10T11:47+00:00"
+  },
+  {
+   "t": "Through grief, change and a ring, KAT knows his 'value'. Do the Knicks?",
+   "u": "https://www.espn.com/nba/story/_/id/50733807/new-york-knicks-karl-anthony-towns-contract-mindset",
+   "s": "ESPN",
+   "l": "en",
+   "c": "nba",
+   "d": "2026-12-10T11:41+00:00"
   },
   {
    "t": "EuroLeague Final Four captures bronze in Sports Business Awards 2026",
@@ -386,44 +634,12 @@
    "d": "2026-12-10T10:55+00:00"
   },
   {
-   "t": "Andreas Zagklis celebra “un 2026 increíble de récords” y afronta de forma optimista un 2027 de retos",
-   "u": "https://www.eurohoops.net/es/fiba-world-cup-es/2047289/andreas-zagklis-celebra-un-2026-increible-de-records-y-afronta-optimista-un-2027-de-retos/",
-   "s": "Eurohoops",
-   "l": "es",
-   "c": "international",
-   "d": "2026-12-10T10:44+00:00"
-  },
-  {
-   "t": "La NBA podría dar a conocer sus primeras franquicias europeas durante un viaje a París y Mánchester",
-   "u": "https://www.eurohoops.net/es/nba-news-es/2047288/la-nba-podria-dar-a-conocer-sus-primeras-franquicias-europeas-durante-un-viaje-a-paris-y-manchester/",
-   "s": "Eurohoops",
-   "l": "es",
-   "c": "nba",
-   "d": "2026-12-10T10:40+00:00"
-  },
-  {
-   "t": "Ibon Navarro: «No soy como Guardiola; tengo que adaptarme a mis jugadores»",
-   "u": "https://www.eurohoops.net/es/trademarks-es/2047251/ibon-navarro-no-soy-como-guardiola-tengo-que-adaptarme-a-mis-jugadores/",
-   "s": "Eurohoops",
-   "l": "es",
-   "c": "international",
-   "d": "2026-12-10T09:14+00:00"
-  },
-  {
    "t": "EuroLeague’s official injury report ahead of Round 16 tip-off",
    "u": "https://www.eurohoops.net/en/euroleague/2047178/injury-report-round-16-forrest-back-osmani-out/",
    "s": "Eurohoops",
    "l": "en",
    "c": "euroleague",
    "d": "2026-12-10T06:59+00:00"
-  },
-  {
-   "t": "Resumen de la EuroCup: El Burgos da la sorpresa ante el Aris, derrota manresana en Alemania",
-   "u": "https://www.eurohoops.net/es/eurocup-es/2047088/resumen-de-la-eurocup-un-dominante-lofton-guia-al-hapoel-a-los-octavos-de-final-el-burgos-da-la-sorpresa-ante-el-aris/",
-   "s": "Eurohoops",
-   "l": "es",
-   "c": "euroleague",
-   "d": "2026-12-09T22:11+00:00"
   },
   {
    "t": "Azulmarino Mallorca Palma termina con el invicto de Casademont Zaragoza: ¡Triple empate en lo alto de la LF Endesa!",
@@ -434,92 +650,12 @@
    "d": "2026-12-09T21:58+00:00"
   },
   {
-   "t": "Crvena Zvezda without Butler and Kramer against Valencia",
-   "u": "https://www.eurohoops.net/en/euroleague/2046927/crvena-zvezda-without-butler-and-kramer-against-valencia/",
-   "s": "Eurohoops",
+   "t": "Updated NBA title and MVP odds: Spurs, Wemby lead the way with Celtics, 76ers next",
+   "u": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds",
+   "s": "ESPN",
    "l": "en",
-   "c": "euroleague",
-   "d": "2026-12-09T16:29+00:00"
-  },
-  {
-   "t": "El Asisa Joventut presenta su nuevo proyecto de futuro: sostenibilidad, cantera y modernización del Olímpic Arena",
-   "u": "https://www.eurohoops.net/es/fiba-champions-league-es/2046859/el-asisa-joventut-presenta-su-nuevo-proyecto-de-futuro-sostenibilidad-cantera-y-modernizacion-del-olimpic-arena/",
-   "s": "Eurohoops",
-   "l": "es",
-   "c": "acb",
-   "d": "2026-12-09T14:08+00:00"
-  },
-  {
-   "t": "Tony Parker faces fresh setback as ASVEL sidelines Yves Pons",
-   "u": "https://www.eurohoops.net/en/euroleague/2046842/yves-pons-injury-update-asvel-euroleague/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "euroleague",
-   "d": "2026-12-09T12:46+00:00"
-  },
-  {
-   "t": "Luckia se suma al grupo de patrocinadores de la EuroLeague y la EuroCup hasta 2028",
-   "u": "https://www.eurohoops.net/es/euroleague-es/2046828/luckia-se-suma-al-grupo-de-patrocinadores-de-la-euroleague-y-la-eurocup-hasta-2028/",
-   "s": "Eurohoops",
-   "l": "es",
-   "c": "euroleague",
-   "d": "2026-12-09T12:10+00:00"
-  },
-  {
-   "t": "La valoración de la Euroliga superará la barrera de los 2000 millones de euros con la esperada aprobación de su expansión",
-   "u": "https://www.eurohoops.net/es/euroleague-es/2046829/la-valoracion-de-la-euroliga-superara-la-barrera-de-los-2000-millones-de-euros-con-la-esperada-aprobacion-de-su-expansion/",
-   "s": "Eurohoops",
-   "l": "es",
-   "c": "euroleague",
-   "d": "2026-12-09T12:08+00:00"
-  },
-  {
-   "t": "Resumen de la NBA: El gran arranque de Wemby impulsa a los Spurs a la final de la Copa",
-   "u": "https://www.eurohoops.net/es/nba-news-es/2046830/resumen-de-la-nba-el-gran-arranque-de-wemby-impulsa-a-los-spurs-a-la-final-de-la-copa/",
-   "s": "Eurohoops",
-   "l": "es",
    "c": "nba",
-   "d": "2026-12-09T12:07+00:00"
-  },
-  {
-   "t": "Luckia joins EuroLeague and EuroCup sponsor lineup through 2028",
-   "u": "https://www.eurohoops.net/en/euroleague/2046821/luckia-becomes-official-partner-of-euroleague-basketball-through-2028/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "euroleague",
-   "d": "2026-12-09T11:59+00:00"
-  },
-  {
-   "t": "EuroLeague’s valuation to surpass €2B mark with the expected expansion approval",
-   "u": "https://www.eurohoops.net/en/euroleague/2046785/euroleagues-valuation-to-surpass-e2b-mark-with-the-expected-expansion-approval/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "euroleague",
-   "d": "2026-12-09T10:55+00:00"
-  },
-  {
-   "t": "Resumen de la EuroCup: una más para La Laguna Tenerife",
-   "u": "https://www.eurohoops.net/es/eurocup-es/2046632/resumen-de-la-eurocup-una-mas-para-la-laguna-tenerife/",
-   "s": "Eurohoops",
-   "l": "es",
-   "c": "euroleague",
-   "d": "2026-12-08T22:04+00:00"
-  },
-  {
-   "t": "BC Olympiacos is the best team in Greece for 2026, Bartzokas wins Coach of the Year award",
-   "u": "https://www.eurohoops.net/en/euroleague/2046598/bc-olympiacos-is-the-best-team-in-greece-for-2026-bartzokas-wins-coach-of-the-year-award/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "euroleague",
-   "d": "2026-12-08T20:24+00:00"
-  },
-  {
-   "t": "Patty Mills stuck in the USA, could miss next EuroLeague game",
-   "u": "https://www.eurohoops.net/en/euroleague/2046525/patty-mills-stuck-in-the-usa-set-to-miss-euroleague-game/",
-   "s": "Eurohoops",
-   "l": "en",
-   "c": "euroleague",
-   "d": "2026-12-08T18:08+00:00"
+   "d": "2026-12-09T17:54+00:00"
   },
   {
    "t": "Las reflexiones de Marta Fernández sobre la maternidad y el deporte",
